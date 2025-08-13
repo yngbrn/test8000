@@ -1,0 +1,9 @@
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none}
+.container{max-width:1200px;margin:0 auto;padding:0 16px}
+.header,.footer{width:100%}
+.nav{display:flex;gap:16px;align-items:center}
+.main{min-height:60vh}
